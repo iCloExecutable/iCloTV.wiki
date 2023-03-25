@@ -6,3 +6,9 @@ New update app in 2023
 New phone connection in 2022
 ![image](https://user-images.githubusercontent.com/59067041/227744301-ee666abf-f42b-4331-afe3-bd81365c57c0.png)
 New about page leak in 2023
+![image](https://user-images.githubusercontent.com/59067041/227744401-6f0b5dd3-37a3-4b61-8479-4e7e4b10a152.png)
+Code leak #1
+![image](https://user-images.githubusercontent.com/59067041/227744406-82b49d8a-17de-4b96-bfa6-599ace3f011b.png)
+Code leak #2
+![image](https://user-images.githubusercontent.com/59067041/227744425-1940ef73-a00d-4a66-a881-a1a45edcec28.png)
+Code leak #3
