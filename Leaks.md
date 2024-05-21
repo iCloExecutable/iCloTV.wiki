@@ -10,5 +10,3 @@ New about page leak in 2023
 Code leak #1
 ![image](https://user-images.githubusercontent.com/59067041/227744406-82b49d8a-17de-4b96-bfa6-599ace3f011b.png)
 Code leak #2
-![image](https://user-images.githubusercontent.com/59067041/227744425-1940ef73-a00d-4a66-a881-a1a45edcec28.png)
-Code leak #3
